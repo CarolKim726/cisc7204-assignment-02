@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+openpyxl
+folium
+wordcloud
+pywaffle
+plotly
+dash
+requests
+pillow
+jupyter
+nbconvert
